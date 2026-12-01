@@ -1,0 +1,15 @@
+dimension,metric,value,unit
+segment_share_2023,micro_mini_c1,0.00,pct
+segment_share_2023,small_c2,59.92,pct
+segment_share_2023,compact_c3,58.69,pct
+segment_share_2023,overall_nev_30_capitals,31.51,pct
+trim_advantage_2023,adjusted_range_advantage,19.54,km
+trim_advantage_2023,adjusted_energy_savings,10.43,Wh_per_km
+cost_learning,industry_battery_wrights_law,25.10,pct
+cost_learning,structural_vehicle_mc_learning,2.43,pct
+cost_learning,byd_price_per_range_annual_decline,6.41,pct_per_yr
+diffusion,iea_china_nev_carrying_capacity,65.9,pct
+diffusion,iea_china_nev_midpoint,2022.6,year
+recombination,openalex_diversification_start,0.806,index
+recombination,openalex_diversification_end,0.908,index
+recombination,byd_2025_rd_expenditure,63.4,RMB_billions
